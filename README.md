@@ -2,6 +2,10 @@
 
 Uma retrospectiva interativa criada a partir do download de informações do Instagram. O processamento acontece no navegador, sem backend ou envio dos arquivos para serviços externos.
 
+## Acessar online
+
+[Abra o Instagram Wrapped](https://theuzn064.github.io/instagram-wrapped/). Selecione seu arquivo do Instagram para montar a retrospectiva diretamente no navegador.
+
 ## Usar
 
 1. Baixe este repositório e abra `index.html` no Chrome, Edge ou Firefox.
