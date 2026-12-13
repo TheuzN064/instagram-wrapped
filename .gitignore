@@ -1,0 +1,17 @@
+node_modules/
+work/
+coverage/
+imports/
+exports/
+private/
+originais/
+painel-instagram/
+.env
+.env.*
+*.zip
+*.png
+prepared.json
+real-model.json
+data.json
+test-report.json
+.DS_Store

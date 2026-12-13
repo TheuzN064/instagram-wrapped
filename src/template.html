@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src 'none'; connect-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Instagram Wrapped · Sua retrospectiva</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<noscript>Ative o JavaScript no navegador para importar seus dados e montar a retrospectiva.</noscript>
+<section id="welcome" class="welcome">
+ <header class="welcome-head"><div class="brand"><span data-icon="camera"></span><strong>Instagram <span>Wrapped</span></strong></div><span class="local-label">Feito no seu navegador</span></header>
+ <main class="welcome-main">
+  <div class="welcome-copy"><p class="eyebrow">SUA HISTÓRIA MERECE UM REPLAY</p><h1>Você viveu.<br><span class="gradient-text">Vamos rever?</span></h1><p class="welcome-lead">As conversas, os likes e os momentos que fizeram o seu ano. Tudo em uma retrospectiva só sua.</p><div class="welcome-badges"><span>Conversas</span><span>Seu ritmo</span><span>Seus favoritos</span></div>
+   <div class="preview-art" aria-hidden="true"><div class="preview-card first"><span>Seu jeito de conversar</span><strong>Tem papo<br>pra lembrar.</strong><div class="fake-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="preview-card second"><span>A sua assinatura</span><strong>😂</strong><p>Uma risada diz muito.</p></div></div>
+  </div>
+  <div class="import-panel" id="import-panel">
+   <div id="select-state"><span class="import-symbol" data-icon="archive"></span><p class="eyebrow">COMECE POR AQUI</p><h2>Seu arquivo.<br>Seu Wrapped.</h2><p class="panel-copy">Selecione o download do Instagram em HTML ou JSON. Você pode importar o ZIP ou a pasta já extraída.</p>
+    <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Selecionar arquivos do Instagram"><span data-icon="upload"></span><strong>Arraste seu ZIP para cá</strong><span>ou escolha os arquivos no computador</span></div>
+    <div class="import-actions"><button class="button primary" id="choose-files">Selecionar ZIP</button><button class="button secondary" id="choose-folder">Selecionar pasta</button></div>
+    <input type="file" id="archive-input" accept=".zip" multiple hidden><input type="file" id="folder-input" webkitdirectory multiple hidden>
+    <p class="privacy-copy"><span data-icon="lock"></span>Seus arquivos são lidos aqui. Nada é enviado.</p>
+    <div id="prepared-option" hidden><div class="separator"><span>OU CONTINUE DE ONDE PAROU</span></div><button class="button prepared" id="use-prepared"></button></div>
+    <button class="text-button" id="import-help">Como conseguir meu arquivo?</button>
+   </div>
+   <div id="loading-state" hidden><span class="import-symbol" data-icon="spark"></span><p class="eyebrow">SEU ANO ESTÁ TOMANDO FORMA</p><h2>Juntando<br>suas histórias.</h2><p class="panel-copy" id="loading-text" role="status">Lendo seu arquivo…</p><progress id="import-progress" max="100" value="0"></progress><button class="button secondary" id="cancel-import">Cancelar</button></div>
+   <form id="ready-state" hidden><span class="import-symbol" data-icon="check"></span><p class="eyebrow">TUDO PRONTO PARA O REPLAY</p><h2>Agora é<br>com você.</h2><p class="panel-copy" id="import-summary"></p><label class="form-label">Seu perfil<input id="username" autocomplete="off" maxlength="100" required placeholder="seu.usuario"></label><label class="form-label" id="owner-label">Seu nome nas conversas<select id="owner" aria-label="Seu nome nas conversas"></select></label><label class="form-label">Qual período vamos rever?<select id="range-initial" aria-label="Período inicial"></select></label><button class="button primary full" type="submit">Montar meu Wrapped</button><button class="text-button" id="choose-again" type="button">Escolher outro arquivo</button></form>
+   <div class="error-box" id="import-error" role="alert" hidden></div>
+  </div>
+ </main><footer class="welcome-footer">Um arquivo. Um ano. Muitas histórias.</footer>
+</section>
+<div id="experience" hidden>
+ <header class="experience-head"><button class="brand brand-button" id="back-import" aria-label="Voltar à importação"><span data-icon="camera"></span><strong>Instagram <span>Wrapped</span></strong></button><div class="experience-controls"><select id="range" aria-label="Período da retrospectiva"></select><button class="icon-button" id="privacy" aria-pressed="false" aria-label="Ocultar nomes"><span data-icon="eye"></span></button><button class="icon-button" id="details" aria-label="Ver estatísticas detalhadas"><span data-icon="chart"></span></button></div></header>
+ <main id="stage" class="stage" aria-live="polite"></main>
+ <footer class="experience-footer"><button class="nav-button" id="previous">Anterior</button><nav id="progress" aria-label="Telas da retrospectiva"></nav><span id="page-label" aria-live="polite"></span><button class="nav-button next" id="next">Começar</button></footer>
+</div>
+<dialog id="modal"><header class="modal-head"><h2 id="modal-title"></h2><button class="icon-button dark-icon" id="close-modal" aria-label="Fechar"><span data-icon="close"></span></button></header><div id="modal-body" class="modal-body"></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script id="prepared-data" type="application/json">/*PREPARED*/</script>
+<script>/*FFLATE*/</script><script>/*CORE*/</script><script>/*IMPORTER*/</script><script>/*FILES*/</script><script>/*CARD*/</script><script>/*APP*/</script>
+</body></html>
